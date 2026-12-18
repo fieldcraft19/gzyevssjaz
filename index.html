@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>癒し空間｜沼津市のリラクゼーション・アロマ</title>
+<meta name="description" content="沼津市東熊堂のリラクゼーションサロン「癒し空間」。ボディケア、ストレッチ、アロマのフェイス・ボディ。11時〜22時、日曜定休、ご予約優先。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#16233a;
+  --sea:#35607f;
+  --sea2:#6f9bb5;
+  --dawn:#f1b28c;
+  --rose:#f6d3c2;
+  --mist:#f2f5f8;
+  --ink:#1d2a3f;
+  --gray:#5f6f82;
+  --warm:#c4673a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;color:var(--ink);background:var(--mist);line-height:2;font-size:16px;font-weight:400;-webkit-text-size-adjust:100%}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--dawn);outline-offset:3px}
+.sample{background:#0e1626;color:#c7d0de;font-size:11px;text-align:center;padding:5px 10px;letter-spacing:.04em}
+
+/* ---- hero : 夜明けの駿河湾と富士 ---- */
+.hero{position:relative;min-height:calc(100svh - 24px);display:flex;flex-direction:column;
+  background:linear-gradient(180deg,var(--night) 0%,#3b4f72 38%,#c98e8d 68%,var(--dawn) 86%,#f7d5b5 100%);color:#fff;overflow:hidden}
+.hero .nav{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:20px 6vw;font-weight:500;letter-spacing:.2em;font-size:15px}
+.hero .nav a{font-size:13px;letter-spacing:.1em;text-decoration:none;border:1px solid #fff9;padding:7px 18px;border-radius:99px}
+.hero .copy{position:relative;z-index:3;padding:8vh 6vw 0;max-width:760px}
+.hero h1{font-weight:300;font-size:clamp(34px,8.4vw,68px);line-height:1.5;letter-spacing:.1em}
+.hero h1 b{font-weight:700}
+.hero .copy p{margin-top:20px;font-size:15px;opacity:.92;max-width:26em;letter-spacing:.05em}
+.hero .copy .hours{font-size:13px;opacity:.85;margin-top:12px}
+.hero svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:56%;z-index:1}
+.hero .go{position:absolute;z-index:4;left:6vw;bottom:5vh}
+.btn{display:inline-block;background:#fff;color:var(--night);text-decoration:none;font-weight:700;padding:15px 30px;border-radius:99px;letter-spacing:.08em}
+.btn:hover{background:var(--rose)}
+
+/* ---- common ---- */
+.wrap{max-width:760px;margin:0 auto;padding:0 26px}
+.sec{padding:88px 0}
+h2{font-weight:500;font-size:26px;letter-spacing:.18em;color:var(--sea);margin-bottom:12px}
+.lead{color:var(--gray);margin-bottom:40px;max-width:28em}
+
+.when{list-style:none}
+.when li{font-size:clamp(20px,4.6vw,26px);font-weight:300;line-height:1.6;letter-spacing:.06em;padding:18px 0 18px 30px;position:relative;border-bottom:1px solid #35607f26}
+.when li::before{content:"";position:absolute;left:0;top:50%;width:12px;height:12px;border-radius:50%;background:var(--dawn);transform:translateY(-50%)}
+.when li:first-child{border-top:1px solid #35607f26}
+
+/* ---- menu : 時間から選ぶ ---- */
+.course{background:#fff}
+details{border-top:2px solid var(--sea)}
+details:last-of-type{border-bottom:1px solid #35607f26}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 4px}
+summary::-webkit-details-marker{display:none}
+summary b{font-weight:700;font-size:19px;letter-spacing:.06em;display:block;line-height:1.5}
+summary small{display:block;font-size:13px;color:var(--gray);font-weight:400;letter-spacing:.02em}
+summary::after{content:"";flex:none;width:11px;height:11px;border-right:2px solid var(--sea);border-bottom:2px solid var(--sea);transform:rotate(45deg);margin-right:6px;transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg)}
+.items{padding:0 4px 18px}
+.it{display:grid;grid-template-columns:4.6em 1fr auto;gap:2px 14px;align-items:center;padding:14px 0;border-top:1px solid #35607f1f}
+.it .m{font-weight:300;font-size:34px;line-height:1;color:var(--sea);letter-spacing:-.02em}
+.it .m small{font-size:13px;margin-left:.12em;color:var(--sea2);letter-spacing:.06em}
+.it .n{font-weight:500;font-size:16px;line-height:1.6}
+.it .n small{display:block;font-weight:400;font-size:12.5px;color:var(--gray);line-height:1.6}
+.it .p{font-weight:700;color:var(--warm);font-size:17px;white-space:nowrap}
+.subtle{font-size:13px;color:var(--gray);padding:6px 2px 0}
+.extra{margin-top:26px;font-size:14px;color:var(--ink);background:var(--mist);padding:14px 18px;border-radius:14px}
+.note{font-size:12px;color:var(--gray);margin-top:18px}
+
+/* ---- flow ---- */
+.flow{list-style:none;position:relative;margin-left:8px}
+.flow::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--sea2),var(--dawn))}
+.flow li{position:relative;padding:0 0 30px 40px}
+.flow li::before{content:"";position:absolute;left:0;top:9px;width:16px;height:16px;border-radius:50%;background:var(--mist);border:3px solid var(--sea)}
+.flow b{display:block;font-weight:700;font-size:17px;letter-spacing:.06em}
+.flow span{color:var(--gray);font-size:15px}
+
+dl{border-top:1px solid #35607f40}
+dl div{display:grid;grid-template-columns:6.5em 1fr;padding:16px 0;border-bottom:1px solid #35607f26}
+dt{color:var(--sea);font-weight:700}
+.maplink{display:inline-block;margin-top:18px;color:var(--sea);font-weight:700;text-underline-offset:5px}
+
+.reserve{background:linear-gradient(180deg,#3b4f72,var(--night));color:#fff;text-align:center;padding-bottom:70px}
+.reserve h2{color:#fff}
+.reserve p{max-width:24em;margin:0 auto 22px;opacity:.92}
+.tel{display:block;font-weight:300;font-size:clamp(30px,8.5vw,44px);letter-spacing:.08em;color:#fff;text-decoration:none;margin:0 auto 18px}
+.reserve .btns{display:flex;flex-direction:column;gap:12px;max-width:320px;margin:0 auto}
+.reserve .btn{background:var(--dawn);color:var(--night)}
+.reserve .btn:hover{background:var(--rose)}
+.reserve .btn.line{background:transparent;color:#fff;border:1px solid #fff9}
+.reserve .btn.line:hover{background:#ffffff1f}
+footer{background:var(--night);color:#8fa0b8;text-align:center;font-size:12px;padding:0 16px 40px}
+
+@media (min-width:720px){
+  .hero svg{height:62%}
+  .reserve .btns{flex-direction:row;max-width:none;justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="sample">SAMPLE　提案用です。内容は以前の投稿をもとにしています</div>
+
+<header class="hero">
+  <div class="nav"><span>癒し空間</span><a href="tel:0559417036">電話する</a></div>
+  <div class="copy">
+    <h1>ほっと一息、<br><b>わたしの</b>時間。</h1>
+    <p>沼津市東熊堂のリラクゼーションサロン。<br>ボディケアから、アロマのフェイス・ボディまで。</p>
+    <p class="hours">11:00〜22:00　日曜定休　ご予約優先</p>
+  </div>
+  <svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path d="M-20 300 L430 300 C500 300 540 215 580 168 C592 154 602 146 612 142 L640 142 C650 146 660 154 672 168 C712 215 752 300 820 300 L1220 300 L1220 420 L-20 420Z" fill="#26324f"/>
+    <path d="M580 168 C592 154 602 146 612 142 L640 142 C650 146 660 154 672 168 C655 176 640 170 626 182 C612 170 596 176 580 168Z" fill="#f2e3dc" opacity=".92"/>
+    <path d="M-20 300 Q150 288 300 300 T600 300 T900 300 T1220 300 L1220 420 L-20 420Z" fill="#4a7595"/>
+    <path d="M-20 335 Q130 322 280 335 T580 335 T880 335 T1220 335 L1220 420 L-20 420Z" fill="#35607f"/>
+    <path d="M-20 372 Q160 358 320 372 T640 372 T960 372 T1220 372 L1220 420 L-20 420Z" fill="#26496a"/>
+  </svg>
+  <div class="go"><a class="btn" href="#reserve">予約・相談する</a></div>
+</header>
+
+<main>
+<section class="sec">
+  <div class="wrap">
+    <h2>こんなときに</h2>
+    <p class="lead">がんばった日の終わりに、少し立ち寄れる場所です。</p>
+    <ul class="when">
+      <li>首・肩・全身を、しっかりほぐしたいとき</li>
+      <li>足がむくんで、重たいとき</li>
+      <li>お顔やお肌も、いたわりたいとき</li>
+      <li>まずは20分から試したいとき</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec course" id="menu">
+  <div class="wrap">
+    <h2>コース</h2>
+    <p class="lead">時間でお選びください。タップすると開きます。</p>
+
+    <details open>
+      <summary><span><b>ボディケア</b><small>指圧・整体マッサージ</small></span></summary>
+      <div class="items">
+        <div class="it"><div class="m">20<small>分</small></div><div class="n">体験コース<small>首筋・肩こり</small></div><div class="p">2,000円</div></div>
+        <div class="it"><div class="m">40<small>分</small></div><div class="n">リフレッシュ40<small>全身</small></div><div class="p">3,500円</div></div>
+        <div class="it"><div class="m">60<small>分</small></div><div class="n">リフレッシュ60<small>ゆったり全身</small></div><div class="p">4,500円</div></div>
+        <div class="it"><div class="m">70<small>分</small></div><div class="n">フット30＋リフレッシュ40<small>しっかりケア</small></div><div class="p">7,000円</div></div>
+        <p class="subtle">延長は10分 1,000円</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><span><b>ストレッチマッサージ</b><small>全身くまなく</small></span></summary>
+      <div class="items">
+        <div class="it"><div class="m">60<small>分</small></div><div class="n">基本コース・お試し</div><div class="p">5,500円</div></div>
+        <div class="it"><div class="m">90<small>分</small></div><div class="n">背中・腰がお疲れの方</div><div class="p">8,000円</div></div>
+        <div class="it"><div class="m">120<small>分</small></div><div class="n">全身くまなく・極上マッサージ</div><div class="p">11,000円</div></div>
+      </div>
+    </details>
+
+    <details>
+      <summary><span><b>フット・ハンド・ヘッド</b><small>部分ケア</small></span></summary>
+      <div class="items">
+        <div class="it"><div class="m">20<small>分</small></div><div class="n">フットケア<small>足裏のみ</small></div><div class="p">2,800円</div></div>
+        <div class="it"><div class="m">30<small>分</small></div><div class="n">フットケア<small>足裏からふくらはぎまで、オイルマッサージ</small></div><div class="p">3,800円</div></div>
+        <div class="it"><div class="m">40<small>分</small></div><div class="n">フットケア<small>足裏からひざ上まで、しっかりケア</small></div><div class="p">4,800円</div></div>
+        <div class="it"><div class="m">20<small>分</small></div><div class="n">ハンドリフレ<small>手のひらからひじ上まで、オイルマッサージ</small></div><div class="p">2,000円</div></div>
+        <div class="it"><div class="m">20<small>分</small></div><div class="n">ヘッドマッサージ<small>頭皮専用ローションで頭皮を指圧。首筋のこりにも</small></div><div class="p">2,000円</div></div>
+      </div>
+    </details>
+
+    <details>
+      <summary><span><b>アロマ フェイス</b><small>男性も女性もOK</small></span></summary>
+      <div class="items">
+        <div class="it"><div class="m">20<small>分</small></div><div class="n">お試しアロマFACE<small>お顔・首・デコルテのオイルマッサージ</small></div><div class="p">2,800円</div></div>
+        <div class="it"><div class="m">40<small>分</small></div><div class="n">スタンダードアロマFACE<small>クレンジング、デコルテ、お顔のオイルマッサージ</small></div><div class="p">4,200円</div></div>
+        <div class="it"><div class="m">60<small>分</small></div><div class="n">スペシャルアロマFACE<small>スタンダードに、お肌のパックと頭皮マッサージを追加</small></div><div class="p">6,800円</div></div>
+        <div class="it"><div class="m">30<small>分</small></div><div class="n">毛穴お掃除コース<small>男性にもおすすめ</small></div><div class="p">3,000円</div></div>
+        <p class="subtle">オプション（単品も可）：マイクロカレント15分 2,500円／Face超音波20分 2,500円／Faceイオン導入20分 2,500円</p>
+      </div>
+    </details>
+
+    <details>
+      <summary><span><b>アロマ ボディ</b><small>オイルマッサージ</small></span></summary>
+      <div class="items">
+        <div class="it"><div class="m">30<small>分</small></div><div class="n">お試しアロマBODY<small>男性も女性もOK。背中、または下半身</small></div><div class="p">3,800円</div></div>
+        <div class="it"><div class="m">50<small>分</small></div><div class="n">スタンダードアロマBODY</div><div class="p">6,200円</div></div>
+        <div class="it"><div class="m">70<small>分</small></div><div class="n">スペシャルフルBODY<small>全身をアロマオイルで</small></div><div class="p">8,400円</div></div>
+        <div class="it"><div class="m">30<small>分</small></div><div class="n">お試しアロマFACE＋アロマBODY<small>FACE＆BODYセット</small></div><div class="p">5,500円</div></div>
+      </div>
+    </details>
+
+    <details>
+      <summary><span><b>まつげパーマ</b><small>EYE LASHES</small></span></summary>
+      <div class="items">
+        <div class="it"><div class="m">40<small>分</small></div><div class="n">まつげパーマ<small>40〜45分</small></div><div class="p">2,400円</div></div>
+      </div>
+    </details>
+
+    <p class="extra">すべてのコースで、ご予約を優先しています。<br>お電話、またはInstagramのメッセージでご連絡ください。</p>
+    <p class="note">※料金は以前の投稿をもとにした表示です。現在の内容に合わせて更新します。</p>
+  </div>
+</section>
+
+<section class="sec" id="flow">
+  <div class="wrap">
+    <h2>ご来店の流れ</h2>
+    <p class="lead">はじめての方も、手ぶらでどうぞ。</p>
+    <ol class="flow">
+      <li><b>ご予約</b><span>お電話、またはInstagramのメッセージで、日時とコースをお知らせください。</span></li>
+      <li><b>お話を伺います</b><span>気になるところと、ご希望の強さを教えてください。</span></li>
+      <li><b>施術</b><span>呼吸を合わせて、ゆっくりほぐします。</span></li>
+      <li><b>お会計・お見送り</b><span>少しゆっくりしてから、お帰りください。</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="info" style="padding-top:0">
+  <div class="wrap">
+    <h2>店舗情報</h2>
+    <dl>
+      <div><dt>店名</dt><dd>癒し空間</dd></div>
+      <div><dt>所在地</dt><dd>静岡県沼津市東熊堂484-1</dd></div>
+      <div><dt>営業時間</dt><dd>11:00〜22:00</dd></div>
+      <div><dt>定休日</dt><dd>日曜日</dd></div>
+      <div><dt>ご予約</dt><dd>055-941-7036（ご予約優先）<br>Instagramのメッセージ</dd></div>
+    </dl>
+    <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=静岡県沼津市東熊堂484-1" target="_blank" rel="noopener">Googleマップで場所を見る</a>
+  </div>
+</section>
+
+<section class="sec reserve" id="reserve">
+  <div class="wrap">
+    <h2>ご予約・ご相談</h2>
+    <a class="tel" href="tel:0559417036">055-941-7036</a>
+    <p>11:00〜22:00（日曜定休）。Instagramのメッセージでも、お気軽にどうぞ。</p>
+    <div class="btns">
+      <a class="btn" href="tel:0559417036">電話をかける</a>
+      <a class="btn line" href="https://www.instagram.com/iyashikukan/" target="_blank" rel="noopener">Instagramで相談する</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>© 癒し空間　　Website sample by Fieldcraft</footer>
+</body>
+</html>
